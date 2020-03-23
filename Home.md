@@ -10,8 +10,8 @@ to earn forever rewards. when you submit an item, our system will always remembe
 
 # ## why browse? 
 to find sustainable items for your lifestyle. search feature.
-browse on website (public and professional) 365/24/7
-browse in showroom (for professionals only) online during fashion weeks
-browse in showroom (for professional and media) offline during fashion weeks
+- browse on website (public and professional) 365/24/7
+- browse in showroom (for professionals only) online during fashion weeks
+- browse in showroom (for professional and media) offline during fashion weeks
 
 
