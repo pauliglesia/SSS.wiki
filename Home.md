@@ -15,8 +15,7 @@ levels of submissions:
 - production (local series) / level 4
 - global (international series) / level 5
 
-
-# ## why browse? 
+## why browse? 
 to find sustainable items for your lifestyle. search feature.
 - browse on website (public and professional) 365/24/7
 - browse in showroom (for professionals only) online during fashion weeks
