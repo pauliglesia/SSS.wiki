@@ -7,6 +7,14 @@ This is where the general operating system of SSS is detailed and journaled.
 
 ## why submit? 
 to earn forever rewards. when you submit an item, our system will always remember and be thankful for your help. the more sustainable the item becomes and lasts through time, the more earnings you will make. 
+levels of submissions: 
+- idea / level 0
+- drawing / level 1
+- art piece (unique) / level 2
+- prototype (unique with pattern) / level 3
+- production (local series) / level 4
+- global (international series) / level 5
+
 
 # ## why browse? 
 to find sustainable items for your lifestyle. search feature.
